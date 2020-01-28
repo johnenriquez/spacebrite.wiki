@@ -1,6 +1,6 @@
 # Spacebrite Wiki
 
-- Live Demo (not yet deployed)
+- [Live Demo](http://spacebrite-demo.herokuapp.com/)
 
 ## Design Documents
 
