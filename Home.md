@@ -4,7 +4,7 @@
 
 ## Design Documents
 
-- MVP List
+- [MVP Checklist](https://github.com/johnenriquez/spacebrite/wiki/MVP-Checklist)
 - Schema
 - Sample State
 - Frontend routes and components
