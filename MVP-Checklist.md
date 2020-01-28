@@ -1,5 +1,3 @@
-# MVP Checklist
-
 ## 1. New account creation, login, and guest/demo login
 
 ## 2. Production README
