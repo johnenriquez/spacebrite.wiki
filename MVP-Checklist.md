@@ -14,6 +14,6 @@
 
 ## 8. Bonus
 
-### 8a. Categories
+### 8a. Google Maps Integration
 
 ### 8b. Search
