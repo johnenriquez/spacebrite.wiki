@@ -2,7 +2,10 @@
 
 ## 2. Production README
 
-## 3. Heroku
+## 3. [x] Heroku
+- [Spacebrite Demo](http://spacebrite-demo.herokuapp.com/)
+- deployed jan 28 2020
+- 0.5 days
 
 ## 4. Events
 
