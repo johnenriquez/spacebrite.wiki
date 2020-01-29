@@ -21,7 +21,7 @@ column name | data type | details
 column name | data type | details
 --- | --- | ---
 `id` | integer | not null, primary key
-`code` | string | not null
+`identifier` | string | not null, indexed, unique
 `state` | string | not null
 `planet` | string | not null
 `created_at` | datetime | not null
