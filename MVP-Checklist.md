@@ -18,6 +18,7 @@
 ## 5. Trips (eventbrite Registration / Tickets)
 - users can book / cancel trips
 - users can see their booked trips
+- users can register multiple passengers?
 
 ## 6. Bookmarks
 - users can see their bookmarked flights
