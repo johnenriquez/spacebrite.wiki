@@ -16,6 +16,24 @@ column name | data type | details
 
 ## `events`
 
+column name | data type | details
+--- | --- | ---
+`id` | integer | not null, primary key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+
+- event type (category)
+- name
+- .
+- location: venue, online, tbd
+- .
+- start datetime
+- end datetime
+- (recurring?)
+- .
+- event image
+- tags
+
 ## `registrations`
 
 ## `categories`
