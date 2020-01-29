@@ -23,7 +23,7 @@ column name | data type | details
 `updated_at` | datetime | not null
 
 - category_id / event type (category)
-- name
+- title
 - .
 - location: venue, online, tbd
 - .
@@ -33,7 +33,8 @@ column name | data type | details
 - .
 - event image
 - tags
-- event creator
+- event creator | organizer id
+- description
 
 ## `registrations`
 
@@ -45,6 +46,8 @@ column name | data type | details
 
 - user id
 - event id
+- seat
+- no. bags
 
 ## `categories`
 
