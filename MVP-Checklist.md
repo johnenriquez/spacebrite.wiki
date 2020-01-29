@@ -7,6 +7,7 @@
 - [ ] Users can sign up, sign in, log out
 - [ ] Users can use a demo login to try the site
 - [ ] Users can't book trips or bookmark flights unless signed in
+- [ ] Admin can view / edit / delete users
 
 ## 3. Spaceports (eventbrite Categories)
 - [ ] admin can add / edit / remove spaceports
