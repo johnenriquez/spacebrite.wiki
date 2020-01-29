@@ -28,7 +28,7 @@ column name | data type | details
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-- index on `code, unique: true`
+- index on `identifier, unique: true`
 
 ## `flights`
 
@@ -37,7 +37,7 @@ column name | data type | details
 column name | data type | details
 --- | --- | ---
 `id` | integer | not null, primary key
-`number` | string | not null
+`number` | string | not null, indexed, unique
 `spaceline` | string | not null
 `spacecraft` | string | not null
 `origin_id` | integer | not null
@@ -50,6 +50,7 @@ column name | data type | details
 
 - `origin_id` references `spaceports`
 - `destination_id` references `spaceports`
+- index on `number, unique: true`
 
 ## `trips`
 
