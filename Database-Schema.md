@@ -21,58 +21,56 @@ column name | data type | details
 column name | data type | details
 --- | --- | ---
 `id` | integer | not null, primary key
+`number` | string | not null
+`spaceline` | string | not null
+`spacecraft` | string | not null
+`origin_id` | integer | not null
+`departure_time` | datetime | not null
+`destination_id` | integer | not null
+`arrival_time` | datetime | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-- category_id / event type (category)
-- title
-- .
-- location: venue, online, tbd
-- .
-- start datetime
-- end datetime
-- (recurring?)
-- .
-- event image
-- tags
-- event creator | organizer id
-- description
+- `origin_id` references `spaceports`
+- `destination_id` references `spaceports`
 
-## `bookings`
+## `trips`
 
 *alias for Eventbrite's `registrations/tickets`*
 
 column name | data type | details
 --- | --- | ---
 `id` | integer | not null, primary key
+`user_id` | integer | not null
+`round_trip` | boolean | not null
+`outbound_flight_id` | integer | not null
+`return_flight_id` | integer | optional
+`passenger_count` | integer | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-- user id
-- event id
-- seat
-- no. bags
+- `outbound_flight_id` references `flights`
+- `return_flight_id` references `flights`
 
-## `destinations`
+## `spaceports`
 
 *alias for Eventbrite's `categories`*
 
 column name | data type | details
 --- | --- | ---
 `id` | integer | not null, primary key
+`code` | string | not null
+`state` | string | not null
+`planet` | string | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
-
-- name
-- description
 
 ## `bookmarks`
 
 column name | data type | details
 --- | --- | ---
 `id` | integer | not null, primary key
+`user_id` | integer | not null
+`flight_id` | integer | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
-
-- user id
-- event id
