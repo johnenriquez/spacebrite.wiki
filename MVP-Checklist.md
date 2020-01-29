@@ -14,6 +14,8 @@
 
 ## 4. Flights (eventbrite Events)
 - admin can add / edit / remove flights
+- flights cannot be overbooked
+- flights do not overlap?
 
 ## 5. Trips (eventbrite Registration / Tickets)
 - users can book / cancel trips
