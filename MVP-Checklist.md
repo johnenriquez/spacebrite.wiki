@@ -30,7 +30,4 @@
 ## 7. Production README
 
 ## 8. Bonus
-
-### 8a. Google Maps Integration
-
-### 8b. Search
+- [ ] search
