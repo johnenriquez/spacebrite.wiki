@@ -2,25 +2,19 @@
 {
   entities: {
     users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],        
-      },
+      11: { ... },
     },
     spaceports: {
-      1: {
-        id: 1,
-      },
+      1: { ... },
     },
     flights: {
-      10: {
-        id: 10,
-      },
+      10: { ... },
     },
     trips: {
+      6: { ... },
     },
     bookmarks: {
+      9: { ... },
     },
   },
   ui: {
