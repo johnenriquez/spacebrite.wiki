@@ -4,14 +4,23 @@
 - 0.5 days
 
 ## 2. New account creation, login, and guest/demo login
+- Users can sign up, sign in, log out
+- Users can use a demo login to try the site
+- Users can't book trips or bookmark flights unless signed in
 
 ## 3. Spaceports (eventbrite Categories)
+- admin can add / edit / remove spaceports
+- spaceports show outbound & inbound flights
 
 ## 4. Flights (eventbrite Events)
+- admin can add / edit / remove flights
 
 ## 5. Trips (eventbrite Registration / Tickets)
+- users can book / cancel trips
+- users can see their booked trips
 
 ## 6. Bookmarks
+- users can see their bookmarked flights
 
 ## 7. Production README
 
