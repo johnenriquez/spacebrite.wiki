@@ -27,6 +27,8 @@ column name | data type | details
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
+- index on `code, unique: true`
+
 ## `flights`
 
 *alias for Eventbrite's `events`*
