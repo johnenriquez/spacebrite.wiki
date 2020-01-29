@@ -14,6 +14,19 @@ column name | data type | details
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 
+## `spaceports`
+
+*alias for Eventbrite's `categories`*
+
+column name | data type | details
+--- | --- | ---
+`id` | integer | not null, primary key
+`code` | string | not null
+`state` | string | not null
+`planet` | string | not null
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+
 ## `flights`
 
 *alias for Eventbrite's `events`*
@@ -51,19 +64,6 @@ column name | data type | details
 
 - `outbound_flight_id` references `flights`
 - `return_flight_id` references `flights`
-
-## `spaceports`
-
-*alias for Eventbrite's `categories`*
-
-column name | data type | details
---- | --- | ---
-`id` | integer | not null, primary key
-`code` | string | not null
-`state` | string | not null
-`planet` | string | not null
-`created_at` | datetime | not null
-`updated_at` | datetime | not null
 
 ## `bookmarks`
 
