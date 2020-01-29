@@ -21,6 +21,8 @@
 - users can book / cancel trips
 - users can see their booked trips
 - users can register multiple passengers?
+- trips produce tickets
+- users can view trip pdfs
 
 ## 6. Bookmarks
 - users can see their bookmarked flights
