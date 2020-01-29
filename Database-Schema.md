@@ -33,9 +33,37 @@ column name | data type | details
 - .
 - event image
 - tags
+- event creator
 
 ## `registrations`
 
+column name | data type | details
+--- | --- | ---
+`id` | integer | not null, primary key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+
+- user id
+- event id
+
 ## `categories`
 
+column name | data type | details
+--- | --- | ---
+`id` | integer | not null, primary key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+
+- name
+- description
+
 ## `bookmarks`
+
+column name | data type | details
+--- | --- | ---
+`id` | integer | not null, primary key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+
+- user id
+- event id
