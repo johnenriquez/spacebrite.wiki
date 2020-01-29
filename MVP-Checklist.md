@@ -1,19 +1,19 @@
-## 1. New account creation, login, and guest/demo login
-
-## 2. Production README
-
-## 3. [x] Heroku
+## 1. [x] Heroku
 - [Spacebrite Demo](http://spacebrite-demo.herokuapp.com/)
 - deployed jan 28 2020
 - 0.5 days
 
-## 4. Events
+## 2. New account creation, login, and guest/demo login
 
-## 5. Registration / Tickets
+## 3. Spaceports (eventbrite Categories)
 
-## 6. Categories
+## 4. Flights (eventbrite Events)
 
-## 7. Bookmark Events
+## 5. Trips (eventbrite Registration / Tickets)
+
+## 6. Bookmarks
+
+## 7. Production README
 
 ## 8. Bonus
 
