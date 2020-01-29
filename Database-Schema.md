@@ -14,7 +14,9 @@ column name | data type | details
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 
-## `events`
+## `flights`
+
+*alias for Eventbrite's `events`*
 
 column name | data type | details
 --- | --- | ---
@@ -36,7 +38,9 @@ column name | data type | details
 - event creator | organizer id
 - description
 
-## `registrations`
+## `bookings`
+
+*alias for Eventbrite's `registrations/tickets`*
 
 column name | data type | details
 --- | --- | ---
@@ -49,7 +53,9 @@ column name | data type | details
 - seat
 - no. bags
 
-## `categories`
+## `destinations`
+
+*alias for Eventbrite's `categories`*
 
 column name | data type | details
 --- | --- | ---
