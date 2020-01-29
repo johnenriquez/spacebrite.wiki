@@ -22,7 +22,7 @@ column name | data type | details
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-- event type (category)
+- category_id / event type (category)
 - name
 - .
 - location: venue, online, tbd
