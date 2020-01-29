@@ -9,23 +9,23 @@
 - [ ] Users can't book trips or bookmark flights unless signed in
 
 ## 3. Spaceports (eventbrite Categories)
-- admin can add / edit / remove spaceports
-- spaceports show outbound & inbound flights
+- [ ] admin can add / edit / remove spaceports
+- [ ] spaceports show outbound & inbound flights
 
 ## 4. Flights (eventbrite Events)
-- admin can add / edit / remove flights
-- flights cannot be overbooked
-- flights do not overlap?
+- [ ] admin can add / edit / remove flights
+- [ ] flights cannot be overbooked
+- [ ] flights do not overlap?
 
 ## 5. Trips (eventbrite Registration / Tickets)
-- users can book / cancel trips
-- users can see their booked trips
-- users can register multiple passengers?
-- trips produce tickets
-- users can view trip pdfs
+- [ ] users can book / cancel trips
+- [ ] users can see their booked trips
+- [ ] users can register multiple passengers?
+- [ ] trips produce tickets
+- [ ] users can view trip pdfs
 
 ## 6. Bookmarks
-- users can see their bookmarked flights
+- [ ] users can see their bookmarked flights
 
 ## 7. Production README
 
