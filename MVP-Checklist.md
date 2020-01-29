@@ -1,12 +1,12 @@
-## 1. [x] Heroku
+## 1. Heroku
 - [Spacebrite Demo](http://spacebrite-demo.herokuapp.com/)
 - deployed jan 28 2020
 - 0.5 days
 
 ## 2. New account creation, login, and guest/demo login
-- Users can sign up, sign in, log out
-- Users can use a demo login to try the site
-- Users can't book trips or bookmark flights unless signed in
+- [ ] Users can sign up, sign in, log out
+- [ ] Users can use a demo login to try the site
+- [ ] Users can't book trips or bookmark flights unless signed in
 
 ## 3. Spaceports (eventbrite Categories)
 - admin can add / edit / remove spaceports
