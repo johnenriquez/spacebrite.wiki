@@ -8,4 +8,4 @@
 - [Schema](https://github.com/johnenriquez/spacebrite/wiki/Database-Schema)
 - [Sample State](https://github.com/johnenriquez/spacebrite/wiki/Sample-State)
 - [Frontend Routes](https://github.com/johnenriquez/spacebrite/wiki/Frontend-Routes)
-- Backend routes
+- [Backend routes](https://github.com/johnenriquez/spacebrite/wiki/Backend-Routes)
