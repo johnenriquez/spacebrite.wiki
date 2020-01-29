@@ -8,6 +8,13 @@
 
 ### `users`
 
+- `POST /api/users` - signup
+
+### `session`
+
+- `POST /api/session` - log in
+- `DELETE /api/session` - log out
+
 ### `spaceports`
 
 ### `flights`
