@@ -15,6 +15,7 @@
 
 ## 4. Flights (eventbrite Events)
 - [ ] admin can add / edit / remove flights
+- [ ] users can check in
 - [ ] flights cannot be overbooked
 - [ ] flights do not overlap?
 
