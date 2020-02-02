@@ -60,9 +60,10 @@ column name | data type | details
 --- | --- | ---
 `id` | integer | not null, primary key
 `user_id` | integer | not null
-`round_trip` | boolean | not null
+`round_trip` | boolean | not null, default: false
 `outbound_flight_id` | integer | not null
 `return_flight_id` | integer | optional
+`checked_in` | boolean | not null, default: false
 `passenger_count` | integer | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
