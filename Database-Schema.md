@@ -23,7 +23,7 @@ column name | data type | details
 --- | --- | ---
 `id` | integer | not null, primary key
 `identifier` | string | not null, indexed, unique
-`state` | string | not null
+`locality` | string | not null
 `planet` | string | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
