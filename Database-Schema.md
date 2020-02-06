@@ -45,7 +45,6 @@ column name | data type | details
 `departure_time` | datetime | not null
 `destination_id` | integer | not null
 `arrival_time` | datetime | not null
-`capacity` | integer | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
