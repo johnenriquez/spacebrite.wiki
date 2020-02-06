@@ -41,7 +41,6 @@ column name | data type | details
 `spaceline` | string | not null
 `spacecraft` | string | not null
 `origin_id` | integer | not null
-`checked_in` | boolean | not null, default: false
 `departure_time` | datetime | not null
 `destination_id` | integer | not null
 `arrival_time` | datetime | not null
