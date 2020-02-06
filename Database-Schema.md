@@ -68,6 +68,16 @@ column name | data type | details
 - `outbound_flight_id` references `flights`
 - `return_flight_id` references `flights`
 
+## `checkins`
+
+column name | data type | details
+--- | --- | ---
+`id` | integer | not null, primary key
+`user_id` | integer | not null
+`flight_id` | integer | not null
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+
 ## `bookmarks`
 
 column name | data type | details
